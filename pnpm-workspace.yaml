@@ -35,7 +35,7 @@ catalog:
   tsx: 3.12.7
   typescript: ^5.9.3
   vercel: ^48.12.1
-  vite: ^7.3.6
+  vite: ^7.3.8
   vitepress: ^1.6.4
   vitepress-openapi: ^0.2.2
   vitepress-plugin-llms: ^1.13.4
