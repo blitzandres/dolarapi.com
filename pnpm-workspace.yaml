@@ -13,7 +13,7 @@ catalog:
   '@tailwindcss/vite': ^4.3.3
   '@types/node': ^20.19.43
   '@vueuse/core': ^14.4.0
-  axios: ^1.19.0
+  axios: ^1.22.0
   better-sqlite3: ^12.11.1
   cheerio: 1.0.0-rc.12
   collect.js: ^4.36.1
